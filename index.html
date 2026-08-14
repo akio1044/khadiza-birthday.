@@ -1,0 +1,316 @@
+from pathlib import Path
+
+# ==============================
+# MS. KHADIZA — BIRTHDAY WEBSITE
+# ==============================
+
+html = r'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday, Ms. Khadiza(Relationship Bomber💣) 🎂</title>
+
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: #0f0f14;
+        color: white;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    .page {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 25px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 700px;
+        background: #191923;
+        border: 1px solid #333;
+        border-radius: 25px;
+        padding: 45px 25px;
+        box-shadow: 0 0 40px rgba(255, 105, 180, 0.15);
+    }
+
+    .emoji {
+        font-size: 65px;
+        animation: bounce 1.5s infinite;
+    }
+
+    h1 {
+        font-size: clamp(38px, 9vw, 70px);
+        margin: 15px 0;
+    }
+
+    .pink {
+        color: #ff6fae;
+    }
+
+    .subtitle {
+        color: #bdbdc7;
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    button {
+        margin-top: 30px;
+        padding: 15px 28px;
+        border: none;
+        border-radius: 50px;
+        background: #ff6fae;
+        color: white;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.08);
+        background: #ff4c99;
+    }
+
+    .hidden {
+        display: none;
+    }
+
+    .message {
+        margin-top: 35px;
+        animation: fadeIn 1s ease;
+    }
+
+    .meme {
+        background: #22222d;
+        border-radius: 18px;
+        padding: 22px;
+        margin: 18px 0;
+        text-align: left;
+        border: 1px solid #333340;
+    }
+
+    .meme h3 {
+        color: #ff6fae;
+        margin-bottom: 8px;
+    }
+
+    .meme p {
+        color: #ddd;
+        line-height: 1.6;
+    }
+
+    .final {
+        margin-top: 35px;
+        font-size: 20px;
+        line-height: 1.7;
+    }
+
+    .signature {
+        margin-top: 25px;
+        color: #ff6fae;
+        font-weight: bold;
+        font-size: 22px;
+    }
+
+    .confetti {
+        position: fixed;
+        top: -10px;
+        font-size: 25px;
+        animation: fall linear forwards;
+        pointer-events: none;
+    }
+
+    @keyframes bounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-12px);
+        }
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes fall {
+        to {
+            transform: translateY(110vh) rotate(720deg);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="card">
+
+        <div class="emoji">🎂</div>
+
+        <h1>
+            Happy Birthday<br>
+            <span class="pink">Relationship Bomber💣😒</span> 💗
+        </h1>
+
+        <p class="subtitle">
+            Congratulations! You have successfully survived
+            another year of being fabulous, chaotic and slightly
+            questionable. 😂
+        </p>
+
+        <button onclick="openMessage()">
+            📀Install Khadiza v2.O
+        </button>
+
+        <div id="message" class="message hidden">
+
+            <div class="meme">
+                <h3>📢 Important Announcement</h3>
+                <p>
+                    Today is officially <b>Ms. Khadiza Day.</b><br>
+                    No real cake for you,only virtual cake🎂 🍰
+                </p>
+            </div>
+
+            <div class="meme">
+                <h3>🧠 Character Update</h3>
+                <p>
+                    New age unlocked! 🔓<br>
+		    +5  Bhurapa👵<br>
+                    +10 less Chalak🤓<br>
+                        Cuteness(eida ager motoi ase,no update)<br>
+                    +5  Randomness😉<br>
+		    +1  Life Experience(one year closer to being a ghost👻)<br>
+		    ??? bank balance(Specified Information)<br>
+                    
+                </p>
+            </div>
+
+            <div class="meme">
+                <h3>🚨 System Notification</h3>
+                <p>
+                    Your birthday has been detected.
+                    Unfortunately, there is no "Skip Birthday"
+                    button available at this time. 😭
+                </p>
+            </div>
+
+            <div class="meme">
+                <h3> One Serious Message😌</h3>
+                <p>
+                    On this special day, I sincerely wish you good
+		    health,endless happiness,success, peace and 
+		    absolutely no involvement in other people's 
+		    love life.💀
+                    May this new chapter bring you everything you 
+		    deserve...
+		    Stay AMAZING, Stay WEIRD, Stay YOU and please 
+		    don't take this message as evidence against you.
+                </p>
+            </div>
+
+            <div class="final">
+                <p>
+                    May you keep growing,glowing and giving everyone 
+			 	everyone around you a reasonn to smile.😉
+                </p>
+
+                <p>
+                    And please remember...
+                    <br>
+                    <b>getting older is mandatory.</b>
+                    <br>
+                    <span class="pink">Growing up is optional. </span>
+                </p>
+
+                <div class="signature">
+                    — From someone who calls you<br>
+                    Relationship Bomber 🧨💣
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+function openMessage() {
+
+    document.getElementById("message").classList.remove("hidden");
+
+    // Confetti 🎉
+    const emojis = ["🎉", "🎊", "💗", "✨", "🎂", "🥳"];
+
+    for (let i = 0; i < 60; i++) {
+
+        const confetti = document.createElement("div");
+
+        confetti.className = "confetti";
+
+        confetti.innerText =
+            emojis[Math.floor(Math.random() * emojis.length)];
+
+        confetti.style.left =
+            Math.random() * 100 + "vw";
+
+        confetti.style.animationDuration =
+            (Math.random() * 3 + 2) + "s";
+
+        document.body.appendChild(confetti);
+
+        setTimeout(() => {
+            confetti.remove();
+        }, 5000);
+    }
+
+    // Scroll to message
+    setTimeout(() => {
+        document.getElementById("message").scrollIntoView({
+            behavior: "smooth"
+        });
+    }, 300);
+}
+
+</script>
+
+</body>
+</html>
+'''
+
+# Create folder
+folder = Path("Ms_Khadiza_Birthday")
+folder.mkdir(exist_ok=True)
+
+# Save website
+file = folder / "index.html"
+file.write_text(html, encoding="utf-8")
+
+print("🎂 Birthday website created successfully!")
+print(f"📁 Folder: {folder.resolve()}")
+print(f"🌸 Website file: {file.resolve()}")
